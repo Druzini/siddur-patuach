@@ -1,0 +1,26 @@
+AntiFeatures:
+  NonFreeAssets:
+    en-US: Part of the prayer texts (Torat Emet 357, via Sefaria) is licensed CC-BY-NC.
+Categories:
+  - Reading
+License: Apache-2.0
+SourceCode: https://github.com/Druzini/siddur-patuach
+IssueTracker: https://github.com/Druzini/siddur-patuach/issues
+
+AutoName: סידור פתוח
+
+RepoType: git
+Repo: https://github.com/Druzini/siddur-patuach.git
+
+Builds:
+  - versionName: 1.0.0
+    versionCode: 1
+    commit: v1.0.0
+    subdir: app
+    gradle:
+      - yes
+
+AutoUpdateMode: Version
+UpdateCheckMode: Tags
+CurrentVersion: 1.0.0
+CurrentVersionCode: 1

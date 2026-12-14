@@ -1,0 +1,215 @@
+§ קרבנות
+Weekday Mincha, Korbanot:1
+Weekday Mincha, Korbanot:2
+Weekday Mincha, Korbanot:3
+Weekday Mincha, Korbanot:4
+Weekday Mincha, Korbanot:5
+Weekday Mincha, Korbanot:6
+Weekday Mincha, Korbanot:7
+Weekday Mincha, Korbanot:8
+Weekday Mincha, Korbanot:9
+Weekday Mincha, Korbanot:10
+Weekday Mincha, Korbanot:11
+Weekday Mincha, Korbanot:12
+Weekday Mincha, Korbanot:13
+Weekday Mincha, Korbanot:14
+Weekday Mincha, Korbanot:15
+Weekday Mincha, Korbanot:16
+Weekday Mincha, Korbanot:17
+Weekday Mincha, Korbanot:18
+Weekday Mincha, Korbanot:19
+Weekday Mincha, Korbanot:20
+Weekday Mincha, Korbanot:21
+Weekday Mincha, Korbanot:22
+Weekday Mincha, Korbanot:23
+Weekday Mincha, Korbanot:24
+Weekday Mincha, Korbanot:25
+Weekday Mincha, Korbanot:26
+Weekday Mincha, Korbanot:27
+Weekday Mincha, Korbanot:28
+§ קריאה לתענית ציבור
+Weekday Mincha, Torah Reading for Fast Day:1
+Weekday Mincha, Torah Reading for Fast Day:2
+Weekday Mincha, Torah Reading for Fast Day:3
+§ עמידה
+Weekday Mincha, Amidah:1
+Weekday Mincha, Amidah:2
+Weekday Mincha, Amidah:3
+Weekday Mincha, Amidah:4
+Weekday Mincha, Amidah:5
+Weekday Mincha, Amidah:7
+Weekday Mincha, Amidah:8
+Weekday Mincha, Amidah:9
+Weekday Mincha, Amidah:10
+Weekday Mincha, Amidah:11
+Weekday Mincha, Amidah:15
+Weekday Mincha, Amidah:16
+Weekday Mincha, Amidah:17
+Weekday Mincha, Amidah:19
+Weekday Mincha, Amidah:20
+Weekday Mincha, Amidah:21
+Weekday Mincha, Amidah:22
+Weekday Mincha, Amidah:23
+Weekday Mincha, Amidah:24
+Weekday Mincha, Amidah:25
+Weekday Mincha, Amidah:26
+Weekday Mincha, Amidah:27
+Weekday Mincha, Amidah:28
+Weekday Mincha, Amidah:29
+Weekday Mincha, Amidah:30
+Weekday Mincha, Amidah:31
+Weekday Mincha, Amidah:32
+Weekday Mincha, Amidah:33
+Weekday Mincha, Amidah:34
+Weekday Mincha, Amidah:35
+Weekday Mincha, Amidah:37
+Weekday Mincha, Amidah:38
+Weekday Mincha, Amidah:40
+Weekday Mincha, Amidah:41
+Weekday Mincha, Amidah:42
+Weekday Mincha, Amidah:43
+Weekday Mincha, Amidah:44
+Weekday Mincha, Amidah:45
+Weekday Mincha, Amidah:46
+Weekday Mincha, Amidah:47
+Weekday Mincha, Amidah:50
+Weekday Mincha, Amidah:51
+Weekday Mincha, Amidah:52
+Weekday Mincha, Amidah:53
+Weekday Mincha, Amidah:54
+Weekday Mincha, Amidah:55
+Weekday Mincha, Amidah:58
+Weekday Mincha, Amidah:59
+Weekday Mincha, Amidah:60
+Weekday Mincha, Amidah:61
+Weekday Mincha, Amidah:62
+Weekday Mincha, Amidah:64
+Weekday Mincha, Amidah:65
+Weekday Mincha, Amidah:67
+Weekday Mincha, Amidah:68
+Weekday Mincha, Amidah:69
+Weekday Mincha, Amidah:70
+Weekday Mincha, Amidah:71
+Weekday Mincha, Amidah:72
+Weekday Mincha, Amidah:76
+Weekday Mincha, Amidah:77
+Weekday Mincha, Amidah:78
+Weekday Mincha, Amidah:79
+Weekday Mincha, Amidah:80
+Weekday Mincha, Amidah:81
+Weekday Mincha, Amidah:82
+Weekday Mincha, Amidah:83
+Weekday Mincha, Amidah:84
+Weekday Mincha, Amidah:85
+Weekday Mincha, Amidah:93
+Weekday Mincha, Amidah:94
+Weekday Mincha, Amidah:95
+Weekday Mincha, Amidah:96
+Weekday Mincha, Amidah:97
+Weekday Mincha, Amidah:98
+Weekday Mincha, Amidah:105
+Weekday Mincha, Amidah:106
+Weekday Mincha, Amidah:107
+Weekday Mincha, Amidah:109
+Weekday Mincha, Amidah:118
+Weekday Mincha, Amidah:119
+Weekday Mincha, Amidah:120
+Weekday Mincha, Amidah:121
+Weekday Mincha, Amidah:123
+Weekday Mincha, Amidah:124
+Weekday Mincha, Amidah:125
+Weekday Mincha, Amidah:126
+Weekday Mincha, Amidah:127
+Weekday Mincha, Amidah:128
+§ אבינו מלכנו
+Weekday Mincha, Avinu Malkeinu:1
+Weekday Mincha, Avinu Malkeinu:2
+Weekday Mincha, Avinu Malkeinu:3
+Weekday Mincha, Avinu Malkeinu:4
+Weekday Mincha, Avinu Malkeinu:5
+Weekday Mincha, Avinu Malkeinu:6
+Weekday Mincha, Avinu Malkeinu:7
+Weekday Mincha, Avinu Malkeinu:8
+Weekday Mincha, Avinu Malkeinu:9
+Weekday Mincha, Avinu Malkeinu:10
+Weekday Mincha, Avinu Malkeinu:11
+Weekday Mincha, Avinu Malkeinu:12
+Weekday Mincha, Avinu Malkeinu:13
+Weekday Mincha, Avinu Malkeinu:14
+Weekday Mincha, Avinu Malkeinu:15
+Weekday Mincha, Avinu Malkeinu:16
+Weekday Mincha, Avinu Malkeinu:17
+Weekday Mincha, Avinu Malkeinu:18
+Weekday Mincha, Avinu Malkeinu:19
+Weekday Mincha, Avinu Malkeinu:20
+Weekday Mincha, Avinu Malkeinu:21
+Weekday Mincha, Avinu Malkeinu:22
+Weekday Mincha, Avinu Malkeinu:23
+Weekday Mincha, Avinu Malkeinu:24
+Weekday Mincha, Avinu Malkeinu:25
+Weekday Mincha, Avinu Malkeinu:26
+Weekday Mincha, Avinu Malkeinu:27
+Weekday Mincha, Avinu Malkeinu:28
+Weekday Mincha, Avinu Malkeinu:29
+Weekday Mincha, Avinu Malkeinu:30
+Weekday Mincha, Avinu Malkeinu:31
+Weekday Mincha, Avinu Malkeinu:32
+Weekday Mincha, Avinu Malkeinu:33
+Weekday Mincha, Avinu Malkeinu:34
+Weekday Mincha, Avinu Malkeinu:35
+Weekday Mincha, Avinu Malkeinu:36
+Weekday Mincha, Avinu Malkeinu:37
+Weekday Mincha, Avinu Malkeinu:38
+Weekday Mincha, Avinu Malkeinu:39
+Weekday Mincha, Avinu Malkeinu:40
+Weekday Mincha, Avinu Malkeinu:41
+Weekday Mincha, Avinu Malkeinu:42
+Weekday Mincha, Avinu Malkeinu:43
+Weekday Mincha, Avinu Malkeinu:44
+Weekday Mincha, Avinu Malkeinu:45
+Weekday Mincha, Avinu Malkeinu:46
+Weekday Mincha, Avinu Malkeinu:47
+Weekday Mincha, Avinu Malkeinu:48
+Weekday Mincha, Avinu Malkeinu:49
+Weekday Mincha, Avinu Malkeinu:50
+Weekday Mincha, Avinu Malkeinu:51
+Weekday Mincha, Avinu Malkeinu:52
+Weekday Mincha, Avinu Malkeinu:53
+Weekday Mincha, Avinu Malkeinu:54
+Weekday Mincha, Avinu Malkeinu:55
+§ תחנון
+Weekday Mincha, Tachanun:1
+Weekday Mincha, Tachanun:2
+Weekday Mincha, Tachanun:3
+Weekday Mincha, Tachanun:4
+Weekday Mincha, Tachanun:5
+Weekday Mincha, Tachanun:6
+Weekday Mincha, Tachanun:7
+Weekday Mincha, Tachanun:8
+Weekday Mincha, Tachanun:9
+Weekday Mincha, Tachanun:10
+Weekday Mincha, Tachanun:11
+Weekday Mincha, Tachanun:12
+Weekday Mincha, Tachanun:13
+Weekday Mincha, Tachanun:14
+Weekday Mincha, Tachanun:15
+Weekday Mincha, Tachanun:16
+Weekday Mincha, Tachanun:17
+Weekday Mincha, Tachanun:18
+Weekday Mincha, Tachanun:19
+Weekday Mincha, Tachanun:20
+Weekday Mincha, Tachanun:21
+Weekday Mincha, Tachanun:22
+Weekday Mincha, Tachanun:23
+Weekday Mincha, Tachanun:24
+Weekday Mincha, Tachanun:25
+Weekday Mincha, Tachanun:26
+Weekday Mincha, Tachanun:27
+Weekday Mincha, Tachanun:28
+Weekday Mincha, Tachanun:29
+Weekday Mincha, Tachanun:30
+Weekday Mincha, Tachanun:31
+Weekday Mincha, Tachanun:32
+Weekday Mincha, Tachanun:33
+Weekday Mincha, Tachanun:34
+Weekday Mincha, Tachanun:35

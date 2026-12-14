@@ -1,0 +1,215 @@
+# Order of Sefaria "Siddur Sefard" sections that make each prayer.
+# `when` (optional) is a condition over content/facts.json; the whole section is skipped when false.
+shacharit:
+  - section: "Upon Arising, Modeh Ani"
+  - section: "Upon Arising, Tallit"
+  - section: "Upon Arising, Tefilin"
+    when: not chol_hamoed
+  - section: "Upon Arising, Introductory Prayers"
+  - section: "Upon Arising, Upon Entering Synagogue"
+  - section: "Weekday Shacharit, Morning Blessings"
+  - section: "Weekday Shacharit, Blessings on Torah"
+  - section: "Weekday Shacharit, Morning Prayer"
+  - section: "Weekday Shacharit, Korbanot"
+  - section: "Weekday Shacharit, B'raita d'Rabi Yishmael"
+  - section: "Weekday Shacharit, Hodu"
+  - section: "Weekday Shacharit, Yishtabach"
+  - section: "Weekday Shacharit, The Shema"
+  - section: "Weekday Shacharit, Amidah"
+  - section: "Rosh Chodesh, Hallel"
+    refs: "1-28"
+    when: hallel
+  # On Sukkot the Hoshanot come before the Kaddish that ends Hallel (Torat Emet, Hoshanot 37).
+  - section: "Sukkot, First Day & Chol HaMoed"
+    refs: "1-6,8-11,13-16,18-21,23-26,28-31,33-36"
+    title: "הושענות"
+    when: sukkot and chol_hamoed and not hoshana_rabba and not shabbat
+  - section: "Sukkot, Hoshana Rabba"
+    refs: "1-49"
+    title: "הושענות להושענא רבה"
+    when: hoshana_rabba and not shabbat
+  - section: "Rosh Chodesh, Hallel"
+    refs: "29-35"
+    title: "קדיש"
+    when: hallel
+  - section: "Weekday Shacharit, Avinu Malkeinu"
+    when: avinu_malkeinu
+  - section: "Weekday Shacharit, Tachanun"
+    when: tachanun
+  - section: "Weekday Shacharit, For Monday & Thursday"
+  - section: "Weekday Shacharit, Torah Reading"
+    when: (monday_thursday or chanukah or purim or taanit_tzibur) and not rosh_chodesh and not chol_hamoed
+  - section: "Rosh Chodesh, Torah Reading"
+    refs: "1-21"
+    title: "קריאת התורה"
+    when: rosh_chodesh or (chol_hamoed and not shabbat)
+  - section: "Torah Readings, Torah Reading for Chol Hamoed Pesach"
+    refs: "1,3-7,9-13,15-19,21-25,27-31"
+    when: pesach and chol_hamoed and not shabbat
+  - section: "Torah Readings, Torah Reading for Chol Hamoed Sukkot"
+    when: sukkot and chol_hamoed and not shabbat
+  - section: "Rosh Chodesh, Torah Reading"
+    refs: "22-29"
+    title: "אחרי קריאת התורה"
+    when: rosh_chodesh or (chol_hamoed and not shabbat)
+  - section: "Torah Readings, Fast Day Torah Reading"
+    when: taanit_tzibur and not tisha_bav
+  - section: "Weekday Shacharit, Ashrei"
+    refs: "24-30"
+    title: "הכנסת ספר תורה"
+    when: monday_thursday or rosh_chodesh or chanukah or purim or taanit_tzibur or (chol_hamoed and not shabbat)
+  - section: "Weekday Shacharit, Ashrei"
+    refs: "1-23"
+  - section: "Rosh Chodesh, Mussaf"
+    refs: "1-44"
+    when: rosh_chodesh
+  - section: "Holidays, Yom Tov Musaf Amidah"
+    refs: "1-17,19,21-24,26,43-44,46,48-49,52-53,56-57,60-61,64-65,68-69,76-78,82-104"
+    title: "מוסף לחול המועד"
+    when: chol_hamoed and not shabbat
+  - section: "Weekday Shacharit, Beit Yaakov"
+  - section: "Weekday Shacharit, Song of the Day"
+  - section: "Weekday Shacharit, Barchi Nafshi"
+    when: rosh_chodesh
+  - section: "Weekday Shacharit, L'David Hashem"
+    when: ledavid
+  - section: "Weekday Shacharit, Kaveh"
+  - section: "Weekday Shacharit, Aleinu"
+mincha:
+  - section: "Shabbat Eve Mincha, Mincha"
+    refs: "1-32"
+    when: friday
+  - section: "Weekday Mincha, Korbanot"
+    when: not friday
+  - section: "Weekday Mincha, Torah Reading for Fast Day"
+    when: taanit_tzibur
+  - section: "Weekday Mincha, Amidah"
+  - section: "Weekday Mincha, Avinu Malkeinu"
+    when: avinu_malkeinu
+  - section: "Weekday Mincha, Tachanun"
+maariv:
+  - section: "Weekday Maariv, The Shema"
+  - section: "Weekday Maariv, Amidah"
+  - section: "Weekday Maariv, Motzaei Shabbat"
+    when: sunday
+  - section: "Weekday Maariv, Sefirat HaOmer"
+    when: omer
+asher_yatzar:
+  - section: "Weekday Shacharit, Morning Blessings"
+    refs: "2"
+kriat_shema_al_hamita:
+  - section: "Bedtime Shema"
+birkat_hamazon:
+  # Left out: Yom Tov-only lines (§6.5) – Yaaleh VeYavo for Shemini Atzeret (33) and Rosh HaShana (34),
+  # Harachaman for Rosh HaShana (57-58), the Yom Tov blessings for one who forgot (65-68). Those for Shabbat and Rosh
+  # Chodesh (63-64) come last, under their own title.
+  - section: "Birchat HaMazon, Birchat HaMazon"
+    refs: "1-32,35-56,59-62"
+  # Replaces the closing Harachamans of the main text (51-62) at a Brit Milah meal. Left out: the first nights of
+  # Pesach (12) and Rosh HaShana (13).
+  - section: "Birchat HaMazon, Brit Milah"
+    # ¶17 repeats עשה שלום after יראו; Metsudah's ordinary ending (¶61-62) has it once, before יראו.
+    refs: "1-11,14-16"
+    when: brit_milah
+  - section: "Birchat HaMazon, Birchat HaMazon"
+    refs: "63-64"
+    title: "למי ששכח רצה או יעלה ויבא – לפני ברכת הטוב והמטיב"
+    when: forgot_insertion and (shabbat and not (rosh_chodesh and not (shabbat and sunday and not rosh_chodesh_yesterday)) or rosh_chodesh and not shabbat or chol_hamoed)
+  # Shabbat that is Rosh Chodesh: Metsudah has no combined form; Torat Emet's version of the same section does
+  # (raw paragraphs 80-81 = Sefaria segments 97-98: "בראש חודש שחל בשבת:" and the blessing).
+  - section: "Birchat HaMazon, Birchat HaMazon"
+    versions: ["Torat Emet 357"]
+    as: "Birchat HaMazon, Birchat HaMazon (Torat Emet)"
+    refs: "80-81"
+    title: "למי ששכח רצה או יעלה ויבא – לפני ברכת הטוב והמטיב"
+    when: forgot_insertion and shabbat and rosh_chodesh and not (shabbat and sunday and not rosh_chodesh_yesterday)
+meein_shalosh:
+  # Left out: the Rosh HaShana line (11), Yom Tov only (§6.5).
+  - section: "Blessings, Me'ein Shalosh"
+    refs: "1-10,12-17"
+hafrashat_challah:
+  - section: "Blessings, Separating Challah"
+terumot_maasrot:
+  - section: "Blessings, Separating Terumot & Maasrot"
+tefilat_haderech:
+  - section: "Blessings, Traveler's Prayer"
+brit_milah:
+  - section: "Various Blessings, Circumcision"
+sheva_brachot:
+  - section: "Various Blessings, Sheva Berachot"
+mealtime:
+  - section: "Mealtime Blessings"
+blessing_on_foods:
+  - section: "Birchat HaMazon, Blessing on Foods"
+haetz:
+  - section: "Blessings, Ha'etz"
+haadamah:
+  - section: "Blessings, Ha'adamah"
+shehakol:
+  - section: "Blessings, Shehakol"
+borei_nefashot:
+  - section: "Blessings, Borei Nefashot"
+shehecheyanu:
+  - section: "Blessings, Shehecheyanu"
+fragrant_spices:
+  - section: "Blessings, Fragrant Spices"
+fragrant_herbs:
+  - section: "Blessings, Fragrant Herbs"
+fragrant_shrubs:
+  - section: "Blessings, Fragrant Shrubs"
+fragrant_fruit:
+  - section: "Blessings, Fragrant Fruit"
+fragrant_oils:
+  - section: "Blessings, Fragrant Oils"
+lightning_thunder:
+  - section: "Blessings, Lightning & Thunder"
+rainbow:
+  - section: "Blessings, Seeing Rainbow"
+ocean:
+  - section: "Blessings, Seeing Ocean"
+praise_blessings:
+  - section: "Blessings, Various Blessings of Praise"
+tevilat_kelim:
+  - section: "Blessings, Immersing Utensils"
+mezuzah:
+  - section: "Blessings, Mezuzah"
+tefilat_haderech_avir:
+  - section: "Blessings, Air Traveler's Prayer"
+pidyon_haben:
+  - section: "Various Blessings, Redeeming Firstborn"
+erusin_nisuin:
+  - section: "Various Blessings, Marriage Blessings"
+chanukah_lighting:
+  - section: "Chanukah, Menorah Lighting"
+sefirat_haomer:
+  - section: "Weekday Maariv, Sefirat HaOmer"
+kiddush_levana:
+  - section: "Kiddush Levanah"
+birkat_hailanot:
+  - section: "Blessings, Blossoming Fruit Tree"
+havdala:
+  - section: "Motzaei Shabbat , Havdala"
+shir_hashirim:
+  - section: "Shabbat Eve Mincha, Song of Songs"
+# Fast-day Selichot: each fast's own section, only on its day.
+selichot:
+  - section: "Fast Days, Selichot for Asara B'Tevet"
+    when: asara_betevet
+  - section: "Fast Days, Selichot for Taanit Esther"
+    when: taanit_esther
+  - section: "Fast Days, Selichot for 17 Tamuz"
+    when: shiva_asar_betammuz
+# Not in Siddur Sefard: the only openly licensed text is Sefaria's Siddur Edot HaMizrach (Shaliehsaboo Edition, CC0).
+tikkun_chatzot:
+  - section: "The Midnight Rite, LeShem Yichud"
+    book: "Siddur Edot HaMizrach"
+    versions: ["Shaliehsaboo Edition"]
+  # LeShem Yichud 2: "אין אומרים תיקון רחל ואומרים תיקון לאה בימים שאין אומרים תחנון". The finer exceptions it lists
+  # (Omer, Ten Days, after the molad, a mourner's or groom's house, Shemitta) are left to the user.
+  - section: "The Midnight Rite, Tikkun Rachel"
+    book: "Siddur Edot HaMizrach"
+    versions: ["Shaliehsaboo Edition"]
+    when: tachanun_day
+  - section: "The Midnight Rite, Tikkun Leah"
+    book: "Siddur Edot HaMizrach"
+    versions: ["Shaliehsaboo Edition"]

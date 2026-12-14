@@ -1,0 +1,427 @@
+# When each Sefaria paragraph is said (Nusach Sefard). Unlisted paragraphs are always shown.
+# refs are 1-based paragraph numbers inside the section (see content/raw/*.json).
+
+"Weekday Shacharit, Hodu":
+  - {refs: "1,7,12,14,16,18,20,22,24,26,28,30,32,37", when: show_notes}
+  - {refs: "15", when: mizmor_letoda}
+
+"Weekday Shacharit, Amidah":
+  - {refs: "4-5", when: aseret_yemei_teshuva}
+  - {refs: "6,14,18,39,61,69,90,106,120", when: show_notes}
+  - group: shacharit_gevurot
+    alternatives:
+      - {refs: "10-11", when: morid_hatal}
+      - {refs: "12-13", when: mashiv_haruach}
+  - {refs: "16-17", when: aseret_yemei_teshuva}
+  - {refs: "20-33", when: not yachid_mode}
+  - group: shacharit_hakadosh
+    alternatives:
+      - {refs: "37-38", when: aseret_yemei_teshuva}
+      - {refs: "36", when: not aseret_yemei_teshuva}
+  - {refs: "48", when: taanit_tzibur and chazan_mode}
+  - {refs: "51-52", when: not has_sick_name}
+  - {dynamic: sick_name, after: "52", when: has_sick_name, template_ref: "52"}
+  - group: shacharit_barech
+    alternatives:
+      - {refs: "56-57", when: vten_beracha}
+      - {refs: "58-59", when: vten_tal_umatar}
+  - group: shacharit_mishpat
+    alternatives:
+      - {refs: "67-68", when: aseret_yemei_teshuva}
+      - {refs: "66", when: not aseret_yemei_teshuva}
+  - {refs: "84-85,89", when: yaaleh_veyavo}
+  - {refs: "86", when: rosh_chodesh}
+  - {refs: "87", when: chol_hamoed and pesach}
+  - {refs: "88", when: chol_hamoed and sukkot}
+  - {refs: "95-96", when: not yachid_mode}
+  - {refs: "97-98", when: al_hanissim}
+  - {refs: "99-100", when: chanukah}
+  - {refs: "101-102", when: purim}
+  - {refs: "104-105", when: aseret_yemei_teshuva}
+  - {refs: "108-115", when: chazan_mode}
+  - {refs: "118-119", when: aseret_yemei_teshuva}
+  - {dynamic: personal_verse, after: "123", when: has_personal_verse}
+
+"Rosh Chodesh, Hallel":
+  - {refs: "2", when: show_notes}
+  - {refs: "6-7,9-10", when: hallel_shalem}
+  - {refs: "26-28", when: rosh_chodesh}
+  - {refs: "29-32", when: not yachid_mode}
+  - {refs: "33-35", when: not yachid_mode and (rosh_chodesh or not chanukah)}
+
+"Weekday Shacharit, Tachanun":
+  - {refs: "1-2", when: show_notes}
+
+"Weekday Shacharit, For Monday & Thursday":
+  - {refs: "1-20", when: monday_thursday and tachanun}
+  - {refs: "21-25", when: tachanun}
+  - {refs: "26-30", when: not yachid_mode and not hallel}
+
+"Weekday Shacharit, Ashrei":
+  - {refs: "2-3,5", when: show_notes}
+  - {refs: "4", when: tachanun}
+  - {refs: "17-20", when: not yachid_mode}
+  - {refs: "21-23", when: not yachid_mode and not rosh_chodesh and not chol_hamoed}
+
+"Weekday Shacharit, Song of the Day":
+  - {refs: "1", when: show_notes}
+  - {refs: "2-5", when: sunday}
+  - {refs: "6-9", when: monday}
+  - {refs: "10-13", when: tuesday}
+  - {refs: "14-17", when: wednesday}
+  - {refs: "18-21", when: thursday}
+  - {refs: "22-24", when: friday}
+
+"Weekday Shacharit, Torah Reading":
+  - {refs: "1-2", when: tachanun}
+  - {refs: "35-40", when: monday_thursday and tachanun}
+
+"Weekday Maariv, The Shema":
+  - {refs: "27-29", when: not in_israel}
+
+"Weekday Mincha, Korbanot":
+  - {refs: "24-28", when: not yachid_mode}
+
+"Weekday Mincha, Amidah":
+  - {refs: "4-5", when: aseret_yemei_teshuva}
+  - {refs: "6,14,18,39,66,92,108,122", when: show_notes}
+  - group: mincha_gevurot
+    alternatives:
+      - {refs: "10-11", when: morid_hatal}
+      - {refs: "12-13", when: mashiv_haruach}
+  - {refs: "16-17", when: aseret_yemei_teshuva}
+  - {refs: "20-33", when: not yachid_mode}
+  - group: mincha_hakadosh
+    alternatives:
+      - {refs: "37-38", when: aseret_yemei_teshuva}
+      - {refs: "36", when: not aseret_yemei_teshuva}
+  - {refs: "48-49", when: taanit_tzibur and chazan_mode}
+  - group: mincha_barech
+    alternatives:
+      - {refs: "54-55", when: vten_beracha}
+      - {refs: "56-57", when: vten_tal_umatar}
+  - group: mincha_mishpat
+    alternatives:
+      - {refs: "64-65", when: aseret_yemei_teshuva}
+      - {refs: "63", when: not aseret_yemei_teshuva}
+  - {refs: "73-75", when: tisha_bav or nachem}
+  - {refs: "81-82", when: taanit_tzibur}
+  - {refs: "86-87,91", when: yaaleh_veyavo}
+  - {refs: "88", when: rosh_chodesh}
+  - {refs: "89", when: chol_hamoed and pesach}
+  - {refs: "90", when: chol_hamoed and sukkot}
+  - {refs: "97-98", when: not yachid_mode}
+  - {refs: "99-100", when: al_hanissim}
+  - {refs: "101-102", when: chanukah}
+  - {refs: "103-104", when: purim}
+  - {refs: "106-107", when: aseret_yemei_teshuva}
+  - {refs: "110-117", when: taanit_tzibur and chazan_mode}
+  - {refs: "120-121", when: aseret_yemei_teshuva}
+  - {dynamic: personal_verse, after: "125", when: has_personal_verse}
+
+"Weekday Mincha, Tachanun":
+  - {refs: "1-17", when: tachanun}
+  - {refs: "18-24", when: not yachid_mode}
+  - {refs: "28-32", when: not yachid_mode}
+  - {refs: "33-35", when: ledavid}
+  - {refs: "36-37", when: beit_avel}
+
+"Weekday Maariv, Amidah":
+  - {refs: "4-5", when: aseret_yemei_teshuva}
+  - {refs: "6,14,18,25,45,53,85,91", when: show_notes}
+  - group: maariv_gevurot
+    alternatives:
+      - {refs: "10-11", when: morid_hatal}
+      - {refs: "12-13", when: mashiv_haruach}
+  - {refs: "16-17", when: aseret_yemei_teshuva}
+  - group: maariv_hakadosh
+    alternatives:
+      - {refs: "23-24", when: aseret_yemei_teshuva}
+      - {refs: "22", when: not aseret_yemei_teshuva}
+  - {refs: "28", when: sunday or motzaei_yom_tov}
+  - group: maariv_barech
+    alternatives:
+      - {refs: "40-41", when: vten_beracha}
+      - {refs: "42-43", when: vten_tal_umatar}
+  - group: maariv_mishpat
+    alternatives:
+      - {refs: "51-52", when: aseret_yemei_teshuva}
+      - {refs: "50", when: not aseret_yemei_teshuva}
+  - {refs: "66-67,71", when: yaaleh_veyavo}
+  - {refs: "68", when: rosh_chodesh}
+  - {refs: "69", when: chol_hamoed and pesach}
+  - {refs: "70", when: chol_hamoed and sukkot}
+  - {refs: "76-77", when: al_hanissim}
+  - {refs: "78-79", when: chanukah}
+  - {refs: "80-81", when: purim}
+  - {refs: "83-84", when: aseret_yemei_teshuva}
+  - {refs: "89-90", when: aseret_yemei_teshuva}
+  - {dynamic: personal_verse, after: "94", when: has_personal_verse}
+  - {refs: "97-103", when: not yachid_mode}
+  - {refs: "104-105", when: in_israel}
+  - {refs: "106-111", when: in_israel and not yachid_mode}
+  - {refs: "112-113", when: not yachid_mode}
+  - {refs: "117-121", when: not yachid_mode}
+
+# Chol HaMoed (stage 2). Readings and Hoshanot are chosen by facts from DayFactsCalculator.cholHamoedFacts.
+"Rosh Chodesh, Torah Reading":
+  - {refs: "1", when: rosh_chodesh}
+  - {refs: "22-23", when: rosh_chodesh}
+
+"Torah Readings, Torah Reading for Chol Hamoed Pesach":
+  - {refs: "3-7", when: pesach_reading_1}
+  - {refs: "9-13", when: pesach_reading_2}
+  - {refs: "15-19", when: pesach_reading_3}
+  - {refs: "21-25", when: pesach_reading_4}
+  - {refs: "27-31", when: pesach_reading_5}
+
+"Torah Readings, Torah Reading for Chol Hamoed Sukkot":
+  - {refs: "3", when: reading_korban_2}
+  - {refs: "4", when: reading_korban_3}
+  - {refs: "5", when: reading_korban_4}
+  - {refs: "6", when: reading_korban_5}
+  - {refs: "7", when: reading_korban_6}
+  - {refs: "8", when: reading_korban_7}
+
+"Sukkot, First Day & Chol HaMoed":
+  - {refs: "8-11", when: hoshana_lemaan}
+  - {refs: "13-16", when: hoshana_even}
+  - {refs: "18-21", when: hoshana_om}
+  - {refs: "23-26", when: hoshana_adon}
+  - {refs: "28-31", when: hoshana_eerokh}
+  - {refs: "33-36", when: hoshana_el}
+
+"Holidays, Yom Tov Musaf Amidah":
+  - {refs: "8", when: not yachid_mode}
+  - {refs: "9-10", when: hoshana_rabba and not yachid_mode}
+  - {refs: "11-12", when: not hoshana_rabba and not yachid_mode}
+  - {refs: "13", when: chazan_mode}
+  - {refs: "17", when: pesach}
+  - {refs: "19", when: sukkot}
+  - {refs: "24", when: pesach}
+  - {refs: "26", when: sukkot}
+  # The words after the festival's name are printed only in the Shemini Atzeret line (27).
+  - {excerpt: "27", from: "הַזֶּה", after: "26", when: pesach or sukkot}
+  - {refs: "43-44", when: pesach}
+  - {refs: "46", when: sukkot and not in_israel}
+  - {refs: "48", when: musaf_korban_2}
+  - {refs: "49", when: musaf_last_2}
+  - {refs: "52", when: musaf_korban_3}
+  - {refs: "53", when: musaf_last_3}
+  - {refs: "56", when: musaf_korban_4}
+  - {refs: "57", when: musaf_last_4}
+  - {refs: "60", when: musaf_korban_5}
+  - {refs: "61", when: musaf_last_5}
+  - {refs: "64", when: musaf_korban_6}
+  - {refs: "65", when: musaf_last_6}
+  - {refs: "68", when: musaf_korban_7}
+  - {refs: "69", when: musaf_last_7}
+  - {refs: "84-85", when: not yachid_mode}
+  - {refs: "100-104", when: not yachid_mode}
+
+
+"Weekday Maariv, Sefirat HaOmer":
+  # paragraphs 5-53 are the 49 days; only the count of the day is shown (omer_day)
+  - {dynamic: omer_day, refs: "5-53"}
+
+# Stage 4 – blessings. A meal is assembled with the date's daytime facts plus the user's choices (catalog.yaml).
+# Paragraph numbers checked against the locked Metsudah text on 2026-12-10.
+"Birchat HaMazon, Birchat HaMazon":
+  # 1 על נהרות on days with Tachanun, 2 שיר המעלות on days without it, on Shabbat and at a seudat mitzvah.
+  - group: bh_psalm
+    alternatives:
+      - {refs: "1", when: tachanun_day and not (shabbat or brit_milah or sheva_brachot)}
+      - {refs: "2", when: not tachanun_day or shabbat or brit_milah or sheva_brachot}
+  # Zimun: 3-10 ordinary (7-9 carry "(בעשרה אלהינו)"), 11-17 the Sheva Brachot form (with דוי הסר), instead of it.
+  - group: bh_zimun
+    alternatives:
+      - {refs: "11-17", when: sheva_brachot}
+      - {refs: "3-10", when: zimun and zimun_asara, drop: {"7-9": ["(בעשרה ", ")"]}}
+      - {refs: "3-10", when: zimun, drop: {"7-9": ["(בעשרה אלהינו) "]}}
+  # Who instituted each blessing (editor's notes).
+  - {refs: "18,20,26,37", when: show_notes}
+  # Al HaNissim (25 ועל הכל is the end of the blessing and always said).
+  - {refs: "22", when: al_hanissim}
+  - {refs: "23", when: chanukah}
+  - {refs: "24", when: purim}
+  - {refs: "28", when: shabbat}
+  # Seudah shlishit that runs into a Motzaei Shabbat that is Rosh Chodesh (the "שבת" choice at the Maariv of a Sunday):
+  # Retzeh only, no Yaaleh VeYavo (Mishna Berura 188). When the Shabbat was itself Rosh Chodesh (the second day falls
+  # on Sunday) both applied when the meal began, and both stay.
+  - {refs: "29,35", when: (yaaleh_veyavo or chol_hamoed) and not (rosh_chodesh and (shabbat and sunday and not rosh_chodesh_yesterday))}
+  - {refs: "30", when: rosh_chodesh and not (shabbat and sunday and not rosh_chodesh_yesterday)}
+  - {refs: "31", when: pesach}
+  - {refs: "32", when: sukkot}
+  # 47: "(ואת אשתי/בעלי ...)" – the form by the user's gender.
+  - group: bh_spouse
+    alternatives:
+      - {refs: "47", when: woman, drop: {"47": ["אשתי/"]}}
+      - {refs: "47", when: not woman, drop: {"47": ["/בעלי"]}}
+  # Closing Harachamans; at a Brit Milah meal the Brit Milah section has its own.
+  - {refs: "51-52", when: shabbat and not brit_milah}
+  - {refs: "53-54", when: rosh_chodesh and not (shabbat and sunday and not rosh_chodesh_yesterday) and not brit_milah}
+  - {refs: "55-56", when: chol_hamoed and not brit_milah}
+  - {refs: "59-60", when: sukkot and not brit_milah}
+  - {refs: "61-62", when: not brit_milah}
+  # Blessings for one who forgot (said before הטוב והמטיב): Shabbat 63, Rosh Chodesh 64. 65-68 are Yom Tov only (§6.5).
+  # Shabbat + Rosh Chodesh: the combined form comes from Torat Emet (prayers.yaml). No source has the Chol HaMoed
+  # form: a note instead (coverage.md).
+  - {refs: "63", when: shabbat and not (rosh_chodesh and not (shabbat and sunday and not rosh_chodesh_yesterday)) and not chol_hamoed}
+  - {refs: "64", when: rosh_chodesh and not shabbat}
+  - {note: "לחול המועד – הנוסח אינו במקור; יש לברך מסידור מודפס", after: "64", when: chol_hamoed}
+
+"Birchat HaMazon, Brit Milah":
+  - {refs: "9", when: shabbat}
+  - {refs: "10", when: rosh_chodesh and not (shabbat and sunday and not rosh_chodesh_yesterday)}
+  - {refs: "11", when: chol_hamoed}
+  - {refs: "14", when: sukkot}
+
+# Torat Emet. With no food chosen every form is shown, as printed. The text has a combined form only for
+# mezonot + wine (7, 17); fruit together with another food has no text (none found in an open source either),
+# so the fruit lines are left out and a note sends the user to a printed siddur (coverage.md).
+"Blessings, Me'ein Shalosh":
+  - {refs: "4,14", when: food_wine and not food_mezonot or not (food_mezonot or food_wine or food_fruit)}
+  - {refs: "5", when: food_fruit and not (food_mezonot or food_wine) or not (food_mezonot or food_wine or food_fruit)}
+  - {refs: "6,16", when: food_mezonot and not food_wine or not (food_mezonot or food_wine or food_fruit)}
+  - {refs: "7,17", when: food_mezonot and food_wine or not (food_mezonot or food_wine or food_fruit)}
+  - {note: "ברכה משולבת עם פירות – הנוסח אינו במקור; יש לברך מסידור מודפס", after: "7",
+     when: food_fruit and (food_mezonot or food_wine)}
+  - {refs: "9", when: shabbat}
+  - {refs: "10", when: rosh_chodesh}
+  - {refs: "12", when: pesach or sukkot}
+  # 15, the fruit ending: for fruit of the Land of Israel the printed note's form "ועל פרותיה" (words removed only),
+  # otherwise without the note; as printed when nothing is chosen.
+  - group: meein_fruit_ending
+    alternatives:
+      - {refs: "15", when: food_fruit and not (food_mezonot or food_wine) and fruit_of_israel,
+         drop: {"15": ["הפרות: ( בא\"י ועל ", "):"]}}
+      - {refs: "15", when: food_fruit and not (food_mezonot or food_wine), drop: {"15": [" ( בא\"י ועל פרותיה):"]}}
+      - {refs: "15", when: not (food_mezonot or food_wine or food_fruit)}
+
+# Stage 4 – special prayers. A night prayer is assembled with the Maariv facts of the effective date.
+# Paragraph numbers checked against the locked raw text on 2026-12-10.
+
+# Torat Emet. 1, 3-4, 6, 11, 19, 27 are the editor's lines (2 is the title, pointed, kept as printed); 9 "רק בלילה הראשון:" goes with Shehecheyanu (10).
+"Chanukah, Menorah Lighting":
+  - {refs: "1,3-4,6,11,19,27", when: show_notes}
+  - {refs: "9", when: chanukah_first_night and show_notes}
+  - {refs: "10", when: chanukah_first_night}
+
+# Torat Emet. Saturday night: everything. After Yom Kippur: no spices and no opening verses. After Yom Tov: cup only.
+# The Saturday night that begins Tisha B'Av: only the blessing on the fire (7, with its label "על הנר:"),
+# Shulchan Aruch 556:1 – no cup (2, 4, 5, 8).
+"Motzaei Shabbat , Havdala":
+  - {refs: "1", when: show_notes and not tisha_bav}
+  - {refs: "2,4-5,8", when: not tisha_bav}
+  - {refs: "3,6", when: havdala_besamim}
+  - {refs: "7", when: havdala_ner}
+
+# Torat Emet. 5 ("ישים פניו למזרח…") is an instruction although it carries one pointed word. 23-25: Kaddish.
+"Kiddush Levanah":
+  - {refs: "1-2,5,8", when: show_notes}
+  - {refs: "23-25", when: not yachid_mode}
+
+"Blessings, Blossoming Fruit Tree":
+  - {refs: "2", when: show_notes}
+
+# Metsudah. The text gives no part that is left out on some nights (nor does Torat Emet's version): only instructions.
+"Bedtime Shema":
+  - {refs: "3,6,19,25", when: show_notes}
+
+# Friday Mincha (refs 1-32 in prayers.yaml): 30-32 Half Kaddish.
+"Shabbat Eve Mincha, Mincha":
+  - {refs: "30-32", when: not yachid_mode}
+
+# Torat Emet; each section only on its own fast (prayers.yaml). The source has no Kaddish here. With a minyan only:
+# "ויעבור…" and the Thirteen Attributes as a prayer ("יהוה יהוה … ונקה:"); alone, the rest of that paragraph
+# ("וסלחת לעוננו … סלח לנו אבינו …") is still said.
+"Fast Days, Selichot for Asara B'Tevet":
+  - {refs: "41", when: not yachid_mode}  # Aramaic "רחמנא דעני": only with a congregation (user ruling)
+  - {refs: "1,11,19,25", when: show_notes}
+  - {refs: "4", when: not yachid_mode}
+  - group: selichot_asara_middot_5
+    alternatives:
+      - {refs: "5", when: not yachid_mode}
+      - {refs: "5", when: yachid_mode, drop: {"5": ["יהוה, יהוה, אל, רחום, וחנון, ארך אפים, ורב חסד, ואמת: נצר חסד לאלפים, נשא עון, ופשע, וחטאה, ונקה: "]}}
+  - {refs: "15", when: not yachid_mode}
+  - group: selichot_asara_middot_16
+    alternatives:
+      - {refs: "16", when: not yachid_mode}
+      - {refs: "16", when: yachid_mode, drop: {"16": ["יהוה יהוה אל רחום וחנון ארך אפים ורב חסד ואמת: נצר חסד לאלפים נשא עון ופשע וחטאה ונקה: "]}}
+  - {refs: "23", when: not yachid_mode}
+  - group: selichot_asara_middot_24
+    alternatives:
+      - {refs: "24", when: not yachid_mode}
+      - {refs: "24", when: yachid_mode, drop: {"24": ["יהוה יהוה אל רחום וחנון ארך אפים ורב חסד ואמת: נצר חסד לאלפים נשא עון ופשע וחטאה ונקה: "]}}
+  - {refs: "28", when: not yachid_mode}
+  - group: selichot_asara_middot_29
+    alternatives:
+      - {refs: "29", when: not yachid_mode}
+      - {refs: "29", when: yachid_mode, drop: {"29": ["יהוה יהוה אל רחום וחנון ארך אפים ורב חסד ואמת: נצר חסד לאלפים נשא עון ופשע וחטאה ונקה: "]}}
+
+"Fast Days, Selichot for Taanit Esther":
+  - {refs: "39", when: not yachid_mode}  # Aramaic "רחמנא דעני": only with a congregation (user ruling)
+  - {refs: "1,11,18,24", when: show_notes}
+  - {refs: "4", when: not yachid_mode}
+  - group: selichot_esther_middot_5
+    alternatives:
+      - {refs: "5", when: not yachid_mode}
+      - {refs: "5", when: yachid_mode, drop: {"5": ["יהוה, יהוה, אל, רחום, וחנון, ארך אפים, ורב חסד, ואמת: נצר חסד לאלפים, נשא עון, ופשע, וחטאה, ונקה: "]}}
+  - {refs: "14", when: not yachid_mode}
+  - group: selichot_esther_middot_15
+    alternatives:
+      - {refs: "15", when: not yachid_mode}
+      - {refs: "15", when: yachid_mode, drop: {"15": ["יהוה יהוה אל רחום וחנון ארך אפים ורב חסד ואמת: נצר חסד לאלפים נשא עון ופשע וחטאה ונקה: "]}}
+  - {refs: "22", when: not yachid_mode}
+  - group: selichot_esther_middot_23
+    alternatives:
+      - {refs: "23", when: not yachid_mode}
+      - {refs: "23", when: yachid_mode, drop: {"23": ["יהוה יהוה אל רחום וחנון ארך אפים ורב חסד ואמת: נצר חסד לאלפים נשא עון ופשע וחטאה ונקה: "]}}
+  - {refs: "27", when: not yachid_mode}
+  - group: selichot_esther_middot_28
+    alternatives:
+      - {refs: "28", when: not yachid_mode}
+      - {refs: "28", when: yachid_mode, drop: {"28": ["יהוה יהוה אל רחום וחנון ארך אפים ורב חסד ואמת: נצר חסד לאלפים נשא עון ופשע וחטאה ונקה: "]}}
+
+"Fast Days, Selichot for 17 Tamuz":
+  - {refs: "40", when: not yachid_mode}  # Aramaic "רחמנא דעני": only with a congregation (user ruling)
+  - {refs: "1,11,19,25", when: show_notes}
+  - {refs: "4", when: not yachid_mode}
+  - group: selichot_tamuz_middot_5
+    alternatives:
+      - {refs: "5", when: not yachid_mode}
+      - {refs: "5", when: yachid_mode, drop: {"5": ["יהוה, יהוה, אל, רחום, וחנון, ארך אפים, ורב חסד, ואמת: נצר חסד לאלפים, נשא עון, ופשע, וחטאה, ונקה: "]}}
+  - {refs: "15", when: not yachid_mode}
+  - group: selichot_tamuz_middot_16
+    alternatives:
+      - {refs: "16", when: not yachid_mode}
+      - {refs: "16", when: yachid_mode, drop: {"16": ["יהוה יהוה אל רחום וחנון ארך אפים ורב חסד ואמת: נצר חסד לאלפים נשא עון ופשע וחטאה ונקה: "]}}
+  - {refs: "23", when: not yachid_mode}
+  - group: selichot_tamuz_middot_24
+    alternatives:
+      - {refs: "24", when: not yachid_mode}
+      - {refs: "24", when: yachid_mode, drop: {"24": ["יהוה יהוה אל רחום וחנון ארך אפים ורב חסד ואמת: נצר חסד לאלפים נשא עון ופשע וחטאה ונקה: "]}}
+  - {refs: "28", when: not yachid_mode}
+  - group: selichot_tamuz_middot_29
+    alternatives:
+      - {refs: "29", when: not yachid_mode}
+      - {refs: "29", when: yachid_mode, drop: {"29": ["יהוה יהוה אל רחום וחנון ארך אפים ורב חסד ואמת: נצר חסד לאלפים נשא עון ופשע וחטאה ונקה: "]}}
+
+# Siddur Edot HaMizrach (Shaliehsaboo, CC0); Tikkun Rachel only on days with Tachanun (prayers.yaml). A night
+# prayer: Maariv facts of the effective date, and tachanun_day is that date's day.
+# LeShem Yichud 2 and Tikkun Rachel 7 begin with an instruction in the same paragraph: without notes only the prayer
+# words from the given word on.
+"The Midnight Rite, LeShem Yichud":
+  - {refs: "2", when: show_notes}
+  - {excerpt: "2", from: "לְשֵׁם יִחוּד", after: "1", when: not show_notes}
+
+"The Midnight Rite, Tikkun Rachel":
+  - {refs: "7", when: show_notes}
+  - {excerpt: "7", from: "אוֹי לִי", after: "6", when: not show_notes}
+
+# 4 and 10: "בימים שאין אומרים תחנון לא יאמר" – for 5 (Psalm 20) and 11 ("עד אנה בכיה", the small-type line; 12
+# "תקום תרחם ציון" is printed as text and stays). 13: the custom to end with consolation (an instruction).
+"The Midnight Rite, Tikkun Leah":
+  - {refs: "4,10", when: show_notes and tachanun_day}
+  - {refs: "5,11", when: tachanun_day}
+  - {refs: "13", when: show_notes}

@@ -1,0 +1,15 @@
+{
+ "ref": "Siddur Sefard, Blessings, Mezuzah",
+ "section": "Blessings, Mezuzah",
+ "title_he": "ברכת המזוזה",
+ "version": "Torat Emet 357",
+ "license": "CC-BY-NC",
+ "url": "https://www.sefaria.org/Siddur_Sefard%2C_Blessings%2C_Mezuzah",
+ "fetched": "2026-12-10",
+ "sha256": "c91f9ffafb09b9695dd5673f4fee963017da9693f184be4076a868cb8d21680a",
+ "paragraphs": [
+  "<big><b>בִּרְכַּת הַמְזוּזָה</b></big>",
+  "<small>הקובע מזוזה מברך:</small>",
+  "<b>בָּרוּךְ</b> אַתָּה יְהֹוָה אֱלֹהֵינוּ מֶלֶךְ הָעוֹלָם, אֲשֶׁר קִדְּשָׁנוּ בְּמִצְוֹתָיו וְצִוָּנוּ לִקְבֹּעַ מְזוּזָה:"
+ ]
+}

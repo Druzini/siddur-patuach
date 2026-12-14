@@ -1,0 +1,346 @@
+{
+ "Bedtime Shema": {
+  "count": 36,
+  "sha256": "ca3c0de38d1accd66f7eb22320e7b46b7eb8c70175593f57ba0e52533e447364"
+ },
+ "Birchat HaMazon, Birchat HaMazon": {
+  "count": 68,
+  "sha256": "b7c8b499010401729d8f380c150dad73022eff57ad6fffe644487cc7e8880237"
+ },
+ "Birchat HaMazon, Birchat HaMazon (Torat Emet)": {
+  "count": 89,
+  "sha256": "df8736309957adb4e2fe9953c2b081da416b5fdb1e5f6d627ea914b1469a0b2c"
+ },
+ "Birchat HaMazon, Blessing on Foods": {
+  "count": 5,
+  "sha256": "326d5650b706cace164c77efadd0e3c140439c34be69d99a2632102bd1373181"
+ },
+ "Birchat HaMazon, Brit Milah": {
+  "count": 17,
+  "sha256": "eee6570a77fc0ba13fbccad32e47b5ce2912950f2fcdcb92ae33bbc521fad8c6"
+ },
+ "Blessings, Air Traveler's Prayer": {
+  "count": 4,
+  "sha256": "478b02c0a7f337874f2278d9bc756c130930d89781b0fcc3e68bad646f605dc1"
+ },
+ "Blessings, Blossoming Fruit Tree": {
+  "count": 3,
+  "sha256": "3225cf7e7c0c37d4a0f6005ecb970a606dd12c250ebfb17f682d5721f88469f0"
+ },
+ "Blessings, Borei Nefashot": {
+  "count": 3,
+  "sha256": "a627381ea322ce0b8bef83ce3394ee08ae54f6c79bfa0d5854d3ddb050dbcfbd"
+ },
+ "Blessings, Fragrant Fruit": {
+  "count": 3,
+  "sha256": "58bc07ec45a673e1f16bba9043799794070d49907625101190c2938e130526a8"
+ },
+ "Blessings, Fragrant Herbs": {
+  "count": 3,
+  "sha256": "7c774d0b21ab76cca1af42b6896ec8c1240aed4f180a7ae755da316eb04ad8ca"
+ },
+ "Blessings, Fragrant Oils": {
+  "count": 3,
+  "sha256": "f6d09551d732dd24bda0a157d160c41bf47c6e294cc1807bf0bf686de65854be"
+ },
+ "Blessings, Fragrant Shrubs": {
+  "count": 3,
+  "sha256": "a4e8188c1293408abdb25e741cc1d6ea6a01d3487b05825ff0eea40b76b02303"
+ },
+ "Blessings, Fragrant Spices": {
+  "count": 3,
+  "sha256": "b92f28921fdfc02dada69822da5246c0ff2369144ed740a7174175aa230150a9"
+ },
+ "Blessings, Ha'adamah": {
+  "count": 3,
+  "sha256": "8261a68538c93f0401c7c00770db330eab175913135bb43a184231dc4536b298"
+ },
+ "Blessings, Ha'etz": {
+  "count": 3,
+  "sha256": "756830acc39ec02fe1310a409f9c38b18a388386f071f9e8cac720da44e4de93"
+ },
+ "Blessings, Immersing Utensils": {
+  "count": 3,
+  "sha256": "d14ea9e4dcc9870673dde09ad820c21b410e3c21c91954a63412e9eadf3df248"
+ },
+ "Blessings, Lightning & Thunder": {
+  "count": 5,
+  "sha256": "69a75d27d769987bbbc7040abe7df97eadf27c0f89aaed36f381d32dbe9de319"
+ },
+ "Blessings, Me'ein Shalosh": {
+  "count": 17,
+  "sha256": "4342e287fb5a582dd9c22466937e86364abc2c67c16cdd88f2194104892e4611"
+ },
+ "Blessings, Mezuzah": {
+  "count": 3,
+  "sha256": "c91f9ffafb09b9695dd5673f4fee963017da9693f184be4076a868cb8d21680a"
+ },
+ "Blessings, Seeing Ocean": {
+  "count": 3,
+  "sha256": "23f9fdbf00c6ba24dfae09000dc217d66ef25c425a503dcd28a32bc477ea6499"
+ },
+ "Blessings, Seeing Rainbow": {
+  "count": 3,
+  "sha256": "3518ec2e8b22b05df7b637dba7be54de6cff84e0c23cffb9df0130cd571a72ad"
+ },
+ "Blessings, Separating Challah": {
+  "count": 10,
+  "sha256": "44fa2919391df50e477aea53e595a7cca33d3fcdfb141ea7fe4d2c409fa34b28"
+ },
+ "Blessings, Separating Terumot & Maasrot": {
+  "count": 12,
+  "sha256": "d1a2808df6bc859dfa81665b4869d85e864d348aef58611ed33b22f433fb1d17"
+ },
+ "Blessings, Shehakol": {
+  "count": 3,
+  "sha256": "9d399708e4ab25edfb25009514e861c4272e2e60b51ebb39d877e824c0e75254"
+ },
+ "Blessings, Shehecheyanu": {
+  "count": 3,
+  "sha256": "6b85a79fa1066320c9674541f5d40200189252084d666936ea8583ac78375ba6"
+ },
+ "Blessings, Traveler's Prayer": {
+  "count": 33,
+  "sha256": "ae38fd69e7afecc772dcd479b956506437183f3005dd1f854b96c5d2d2b4a538"
+ },
+ "Blessings, Various Blessings of Praise": {
+  "count": 28,
+  "sha256": "920f1a872444dd3fdc36a9959f4e74acae98892558d37857d6afb87ac1e08c8a"
+ },
+ "Chanukah, Menorah Lighting": {
+  "count": 37,
+  "sha256": "f85d54914b51ed639c411d83346dbda4e4a8e6369ddbe8b8bfcaf20078820ef0"
+ },
+ "Fast Days, Selichot for 17 Tamuz": {
+  "count": 40,
+  "sha256": "0fb41f862277854eff52f5c6e44edc017b1865cdda0f425a1388b032cbad8828"
+ },
+ "Fast Days, Selichot for Asara B'Tevet": {
+  "count": 41,
+  "sha256": "496aa9182e9c809522c53ee143568aa15a6cc3d8434d87476ce348ea9aca51fa"
+ },
+ "Fast Days, Selichot for Taanit Esther": {
+  "count": 39,
+  "sha256": "111854d441535ece1d832a136e7b1f930ea3ec6e99b00d931adb943d57dbe209"
+ },
+ "Holidays, Yom Tov Musaf Amidah": {
+  "count": 120,
+  "sha256": "74c830fc2c838648a1b65eeb130b6b46a2cf1f54ee334a1d4f70492b78f085c1"
+ },
+ "Kiddush Levanah": {
+  "count": 25,
+  "sha256": "ef596fa18fce1fc32f992c9085798ed7dd289022ec7eca744b144c66e2a1c7e4"
+ },
+ "Mealtime Blessings": {
+  "count": 6,
+  "sha256": "b5c1564b917fff52072170a0bed785e88a752482c47026bd038a22699659e974"
+ },
+ "Motzaei Shabbat , Havdala": {
+  "count": 8,
+  "sha256": "37f4e5a42894f8e8aef6607ccbb65cb86d21d0e503e14826f200eaef80b563e9"
+ },
+ "Rosh Chodesh, Hallel": {
+  "count": 35,
+  "sha256": "1074666d62e8aab6ef699e9dcfc48f4d4fe49640c471662dd8ad71b7be80255c"
+ },
+ "Rosh Chodesh, Mussaf": {
+  "count": 64,
+  "sha256": "583caf421aa1ba53603e07d80c3053e6f36c297a897c66227d819e9717ef9f64"
+ },
+ "Rosh Chodesh, Torah Reading": {
+  "count": 29,
+  "sha256": "365e60a2be72fd5c6c2f1d6a4188c20e9a4ad6951bbdba2727d1d0adbdce7a78"
+ },
+ "Shabbat Eve Mincha, Mincha": {
+  "count": 34,
+  "sha256": "ffecada0d65d44563d232fd5da5ff5b3f2cc19a7b5efce287ab50e8a6ebef4cd"
+ },
+ "Shabbat Eve Mincha, Song of Songs": {
+  "count": 16,
+  "sha256": "5f91347ae5adb73aa7bb3bad2463dc9d8bf9b889488533ff897332217de952e9"
+ },
+ "Sukkot, First Day & Chol HaMoed": {
+  "count": 37,
+  "sha256": "3142abdf69580a84f4d2496f3edad7f7327829c90791b7ef3651e2bee4024eac"
+ },
+ "Sukkot, Hoshana Rabba": {
+  "count": 50,
+  "sha256": "9f5d3937dd42bda7be4c3b00a0a24dbd42be1ec25f62fc5fcae49ed03e600b10"
+ },
+ "The Midnight Rite, LeShem Yichud": {
+  "count": 4,
+  "sha256": "f5b47a729ad202ad546d66701f038fc92c17b11eea48cd8ed9f23f598fef84fb"
+ },
+ "The Midnight Rite, Tikkun Leah": {
+  "count": 15,
+  "sha256": "19c2913cdd4d3a114eecc6abfe9f2a3e89f1bac56e7b02d459870e5ddf7450b2"
+ },
+ "The Midnight Rite, Tikkun Rachel": {
+  "count": 9,
+  "sha256": "1512fc9ec6777a2795709eaedd95a9ac1c565b1130cf70bc7fcfee6e97d7edec"
+ },
+ "Torah Readings, Fast Day Torah Reading": {
+  "count": 2,
+  "sha256": "bf5e99d3a3577342ddfb0a75f4876fcf5f52180f3d655f5a974204d212d01c12"
+ },
+ "Torah Readings, Torah Reading for Chol Hamoed Pesach": {
+  "count": 31,
+  "sha256": "008dea9e6e9072bb720181188b9244b7c82f610efedfb8b26559e1c2f9ed8389"
+ },
+ "Torah Readings, Torah Reading for Chol Hamoed Sukkot": {
+  "count": 8,
+  "sha256": "7cd63c333f5c0059bf75974f1ad382ab2f47bbc335d5d64f19767c04ec19b7c9"
+ },
+ "Upon Arising, Introductory Prayers": {
+  "count": 42,
+  "sha256": "e96c9f92f13a0ef2ec30ac846aac55514adaf3598e57d87dadecadfea17af154"
+ },
+ "Upon Arising, Modeh Ani": {
+  "count": 7,
+  "sha256": "9f67468c37b46f56aabb0f630ad81dff2f1b842ac4056aa769e82f85cbfe971a"
+ },
+ "Upon Arising, Tallit": {
+  "count": 6,
+  "sha256": "1a1a7ad7b6ae928c36229addfa23a3c07be8277c66beac47dd82ba0005ae9ceb"
+ },
+ "Upon Arising, Tefilin": {
+  "count": 14,
+  "sha256": "c2c30626643cf42266da13d700e9e0da5ba196e8e82e451d981a21721cad25d6"
+ },
+ "Upon Arising, Upon Entering Synagogue": {
+  "count": 42,
+  "sha256": "dce8c68c93b0b234034a80fbfa49330b8d1f01d29d0b5ff4ffc80d290586564d"
+ },
+ "Various Blessings, Circumcision": {
+  "count": 14,
+  "sha256": "5a9724f9169ef190a73a0f438f22ba7d1749bbebddd925c9a382e535c0a7bcc4"
+ },
+ "Various Blessings, Marriage Blessings": {
+  "count": 3,
+  "sha256": "511e75460f503779d1cdf750967701c6568a7174a0a3fe9891293fc1c550ce8d"
+ },
+ "Various Blessings, Redeeming Firstborn": {
+  "count": 8,
+  "sha256": "1cc614e44798736c76a5e044add087469e657000f5f134f2ce6687c344065e6a"
+ },
+ "Various Blessings, Sheva Berachot": {
+  "count": 7,
+  "sha256": "4e3249e5504f523012dc128d9b61a34aca77b75eb6bfc74ef3272e6ca32cbe83"
+ },
+ "Weekday Maariv, Amidah": {
+  "count": 121,
+  "sha256": "68f84bbe36a82f9812faecde55b6191fce897c9e4cc513dac20fba38368471d9"
+ },
+ "Weekday Maariv, Motzaei Shabbat": {
+  "count": 25,
+  "sha256": "576c75531d95983f24deb5818fdd75a02cbbff68ad9f3bcd02a477b007c84697"
+ },
+ "Weekday Maariv, Sefirat HaOmer": {
+  "count": 65,
+  "sha256": "34eb261f34f82f4adf6cac155734b10965e470b9909e72a91150258f81facdaf"
+ },
+ "Weekday Maariv, The Shema": {
+  "count": 33,
+  "sha256": "17f5a56bb108b91fbf954e9c77fe85694f3101d0b3f834e9dc3e941751e37344"
+ },
+ "Weekday Mincha, Amidah": {
+  "count": 128,
+  "sha256": "ef869dee42b58720fb78ada79af3c680a0c5b87f0d41471011d3796218a56df8"
+ },
+ "Weekday Mincha, Avinu Malkeinu": {
+  "count": 55,
+  "sha256": "33bbcaa1cdd58ec0b8e9f2910e4eea4c677cfec7221610d0511888249df01fd5"
+ },
+ "Weekday Mincha, Korbanot": {
+  "count": 28,
+  "sha256": "c36aadd5cbfbc681c312b44e8af162c3a09b64209a29eaf65cb124330ffc3225"
+ },
+ "Weekday Mincha, Tachanun": {
+  "count": 37,
+  "sha256": "4afe64b2b1161055e06c12efc5a1a13991af05ee64a108756d4079025cb4e0cf"
+ },
+ "Weekday Mincha, Torah Reading for Fast Day": {
+  "count": 3,
+  "sha256": "6ee6aa2cff843c7b4de2357d10af3dc5148fe58052ca974cfcefa1532a83e419"
+ },
+ "Weekday Shacharit, Aleinu": {
+  "count": 9,
+  "sha256": "3398dd6b226f442b1b48d9e13383d2c286de4248d7a71961b97f9dde34a54b0c"
+ },
+ "Weekday Shacharit, Amidah": {
+  "count": 125,
+  "sha256": "2a3acec15f9c48931b1ed8eb3f1a1458f245489ca44b391bb068c7a377c5460f"
+ },
+ "Weekday Shacharit, Ashrei": {
+  "count": 30,
+  "sha256": "f5f46a9950a21d479b2ab786a46906dc28e495342f736e33e4588284ac31dfee"
+ },
+ "Weekday Shacharit, Avinu Malkeinu": {
+  "count": 55,
+  "sha256": "33bbcaa1cdd58ec0b8e9f2910e4eea4c677cfec7221610d0511888249df01fd5"
+ },
+ "Weekday Shacharit, B'raita d'Rabi Yishmael": {
+  "count": 9,
+  "sha256": "576f535ab0dbd753500c9cbed1b24ee9126caa8ed605465f3e273cb6de72f62a"
+ },
+ "Weekday Shacharit, Barchi Nafshi": {
+  "count": 9,
+  "sha256": "b8c2acfc0fedd310155721ba9e7eed5bfa5a747d82c5a44e3f3172ba69030a4d"
+ },
+ "Weekday Shacharit, Beit Yaakov": {
+  "count": 4,
+  "sha256": "1e916dc83dfb40b465840645e2d9a6787d37239aca3e8b1cc4bc6736e517689b"
+ },
+ "Weekday Shacharit, Blessings on Torah": {
+  "count": 26,
+  "sha256": "f145eba39439d0574e6fe9005f5a8c64b7d2d360e068cc709462f94b4f911259"
+ },
+ "Weekday Shacharit, For Monday & Thursday": {
+  "count": 31,
+  "sha256": "e7b6c013d8dd4b7ad18a4e544390bd9c303f380b1d4f746d9ab3b0f0f81b7205"
+ },
+ "Weekday Shacharit, Hodu": {
+  "count": 39,
+  "sha256": "efe995a09e90dcf7c6c16e0ca9b9f588b6e3b05f9f83899d95f4efdf2114f54f"
+ },
+ "Weekday Shacharit, Kaveh": {
+  "count": 18,
+  "sha256": "cbeca83cfc73cfdf21e3a54fdbfd36dfc602425c8f3f3c64722f911fb0256f5e"
+ },
+ "Weekday Shacharit, Korbanot": {
+  "count": 41,
+  "sha256": "d72aa1399a1ef0ddf7773da5393da5086aa051148389da8a15c7c1e6026ff283"
+ },
+ "Weekday Shacharit, L'David Hashem": {
+  "count": 13,
+  "sha256": "ccb363f6f6a4c8eddc0ba943b1199b1be53f45beee9d19ac47d382dc1e94a6a1"
+ },
+ "Weekday Shacharit, Morning Blessings": {
+  "count": 3,
+  "sha256": "022efc16e4525e83cfde201bb44d8eb79a96ddf1f310e4e0b11a9b61640962e2"
+ },
+ "Weekday Shacharit, Morning Prayer": {
+  "count": 14,
+  "sha256": "1cc6b293130a9f6ed1c44e658ea57822dfa6c03897314e27bcd5798d25c109ff"
+ },
+ "Weekday Shacharit, Song of the Day": {
+  "count": 25,
+  "sha256": "c0287aa2f387f76e66db557defe94d8d187e30384011d072899321e7ef04f987"
+ },
+ "Weekday Shacharit, Tachanun": {
+  "count": 14,
+  "sha256": "3524efc38dfc094f6f7c91a1c757728c67ca2d599d6d3b1e49c6b61c5973fd97"
+ },
+ "Weekday Shacharit, The Shema": {
+  "count": 39,
+  "sha256": "471b2b3eff2ba971205cd26153101d62a04be17ccf779e0c3d9c8c3f870633d8"
+ },
+ "Weekday Shacharit, Torah Reading": {
+  "count": 40,
+  "sha256": "f1d6c7a7c0934e86a92a00ca458dfbb48e1bf923b518d7b35b995839cdbff26f"
+ },
+ "Weekday Shacharit, Yishtabach": {
+  "count": 9,
+  "sha256": "7194417d7371f1356b6139248aba0d830d461b4531b5cc6513756e00c25547d9"
+ }
+}

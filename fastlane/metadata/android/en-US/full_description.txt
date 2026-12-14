@@ -1,0 +1,19 @@
+Siddur Patuach ("Open Siddur" in Hebrew) shows each prayer the way it is said today: Yaaleh VeYavo on Rosh Chodesh, Al HaNissim on Chanukah, no Tachanun when it is not said. The text follows Nusach Sefard. The whole app is in Hebrew.
+
+Prayers and blessings
+• Weekday Shacharit, Mincha and Maariv, including Rosh Chodesh, Chol HaMoed and fast days
+• Hallel, and Musaf for Rosh Chodesh and Chol HaMoed
+• Birkat HaMazon, Me'ein Shalosh, the traveler's prayer, Sheva Brachot, Brit Milah and more
+• Chanukah candles, counting the Omer, Kiddush Levanah and Havdalah, shown when their time comes
+
+Reading
+• Automatic scrolling, pinch to zoom, three fonts and a night mode
+
+Calendar and times
+• Hebrew calendar, weekly Torah portion, and halachic times by the opinion you choose
+• Reminders for the Omer and for prayer times
+
+Privacy
+No internet access, no data collection and no ads. Your location is used only to calculate the times, and stays on the phone.
+
+The app does not include the prayers of Shabbat and Yom Tov themselves. Free forever, with open source code. Prayer texts: Siddur Sefard on Sefaria (CC-BY and CC-BY-NC).

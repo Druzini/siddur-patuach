@@ -1,0 +1,482 @@
+§ מודה אני
+Upon Arising, Modeh Ani:1
+Upon Arising, Modeh Ani:2
+Upon Arising, Modeh Ani:3
+Upon Arising, Modeh Ani:4
+Upon Arising, Modeh Ani:5
+Upon Arising, Modeh Ani:6
+Upon Arising, Modeh Ani:7
+§ טלית
+Upon Arising, Tallit:1
+Upon Arising, Tallit:2
+Upon Arising, Tallit:3
+Upon Arising, Tallit:4
+Upon Arising, Tallit:5
+Upon Arising, Tallit:6
+§ תפילין
+Upon Arising, Tefilin:1
+Upon Arising, Tefilin:2
+Upon Arising, Tefilin:3
+Upon Arising, Tefilin:4
+Upon Arising, Tefilin:5
+Upon Arising, Tefilin:6
+Upon Arising, Tefilin:7
+Upon Arising, Tefilin:8
+Upon Arising, Tefilin:9
+Upon Arising, Tefilin:10
+Upon Arising, Tefilin:11
+Upon Arising, Tefilin:12
+Upon Arising, Tefilin:13
+Upon Arising, Tefilin:14
+§ תפילה קודם התפילה
+Upon Arising, Introductory Prayers:1
+Upon Arising, Introductory Prayers:2
+Upon Arising, Introductory Prayers:3
+Upon Arising, Introductory Prayers:4
+Upon Arising, Introductory Prayers:5
+Upon Arising, Introductory Prayers:6
+Upon Arising, Introductory Prayers:7
+Upon Arising, Introductory Prayers:8
+Upon Arising, Introductory Prayers:9
+Upon Arising, Introductory Prayers:10
+Upon Arising, Introductory Prayers:11
+Upon Arising, Introductory Prayers:12
+Upon Arising, Introductory Prayers:13
+Upon Arising, Introductory Prayers:14
+Upon Arising, Introductory Prayers:15
+Upon Arising, Introductory Prayers:16
+Upon Arising, Introductory Prayers:17
+Upon Arising, Introductory Prayers:18
+Upon Arising, Introductory Prayers:19
+Upon Arising, Introductory Prayers:20
+Upon Arising, Introductory Prayers:21
+Upon Arising, Introductory Prayers:22
+Upon Arising, Introductory Prayers:23
+Upon Arising, Introductory Prayers:24
+Upon Arising, Introductory Prayers:25
+Upon Arising, Introductory Prayers:26
+Upon Arising, Introductory Prayers:27
+Upon Arising, Introductory Prayers:28
+Upon Arising, Introductory Prayers:29
+Upon Arising, Introductory Prayers:30
+Upon Arising, Introductory Prayers:31
+Upon Arising, Introductory Prayers:32
+Upon Arising, Introductory Prayers:33
+Upon Arising, Introductory Prayers:34
+Upon Arising, Introductory Prayers:35
+Upon Arising, Introductory Prayers:36
+Upon Arising, Introductory Prayers:37
+Upon Arising, Introductory Prayers:38
+Upon Arising, Introductory Prayers:39
+Upon Arising, Introductory Prayers:40
+Upon Arising, Introductory Prayers:41
+Upon Arising, Introductory Prayers:42
+§ סדר הליכה לבית הכנסת
+Upon Arising, Upon Entering Synagogue:1
+Upon Arising, Upon Entering Synagogue:2
+Upon Arising, Upon Entering Synagogue:3
+Upon Arising, Upon Entering Synagogue:4
+Upon Arising, Upon Entering Synagogue:5
+Upon Arising, Upon Entering Synagogue:6
+Upon Arising, Upon Entering Synagogue:7
+Upon Arising, Upon Entering Synagogue:8
+Upon Arising, Upon Entering Synagogue:9
+Upon Arising, Upon Entering Synagogue:10
+Upon Arising, Upon Entering Synagogue:11
+Upon Arising, Upon Entering Synagogue:12
+Upon Arising, Upon Entering Synagogue:13
+Upon Arising, Upon Entering Synagogue:14
+Upon Arising, Upon Entering Synagogue:15
+Upon Arising, Upon Entering Synagogue:16
+Upon Arising, Upon Entering Synagogue:17
+Upon Arising, Upon Entering Synagogue:18
+Upon Arising, Upon Entering Synagogue:19
+Upon Arising, Upon Entering Synagogue:20
+Upon Arising, Upon Entering Synagogue:21
+Upon Arising, Upon Entering Synagogue:22
+Upon Arising, Upon Entering Synagogue:23
+Upon Arising, Upon Entering Synagogue:24
+Upon Arising, Upon Entering Synagogue:25
+Upon Arising, Upon Entering Synagogue:26
+Upon Arising, Upon Entering Synagogue:27
+Upon Arising, Upon Entering Synagogue:28
+Upon Arising, Upon Entering Synagogue:29
+Upon Arising, Upon Entering Synagogue:30
+Upon Arising, Upon Entering Synagogue:31
+Upon Arising, Upon Entering Synagogue:32
+Upon Arising, Upon Entering Synagogue:33
+Upon Arising, Upon Entering Synagogue:34
+Upon Arising, Upon Entering Synagogue:35
+Upon Arising, Upon Entering Synagogue:36
+Upon Arising, Upon Entering Synagogue:37
+Upon Arising, Upon Entering Synagogue:38
+Upon Arising, Upon Entering Synagogue:39
+Upon Arising, Upon Entering Synagogue:40
+Upon Arising, Upon Entering Synagogue:41
+Upon Arising, Upon Entering Synagogue:42
+§ ברכות השחר
+Weekday Shacharit, Morning Blessings:1
+Weekday Shacharit, Morning Blessings:2
+Weekday Shacharit, Morning Blessings:3
+§ ברכות התורה
+Weekday Shacharit, Blessings on Torah:1
+Weekday Shacharit, Blessings on Torah:2
+Weekday Shacharit, Blessings on Torah:3
+Weekday Shacharit, Blessings on Torah:4
+Weekday Shacharit, Blessings on Torah:5
+Weekday Shacharit, Blessings on Torah:6
+Weekday Shacharit, Blessings on Torah:7
+Weekday Shacharit, Blessings on Torah:8
+Weekday Shacharit, Blessings on Torah:9
+Weekday Shacharit, Blessings on Torah:10
+Weekday Shacharit, Blessings on Torah:11
+Weekday Shacharit, Blessings on Torah:12
+Weekday Shacharit, Blessings on Torah:13
+Weekday Shacharit, Blessings on Torah:14
+Weekday Shacharit, Blessings on Torah:15
+Weekday Shacharit, Blessings on Torah:16
+Weekday Shacharit, Blessings on Torah:17
+Weekday Shacharit, Blessings on Torah:18
+Weekday Shacharit, Blessings on Torah:19
+Weekday Shacharit, Blessings on Torah:20
+Weekday Shacharit, Blessings on Torah:21
+Weekday Shacharit, Blessings on Torah:22
+Weekday Shacharit, Blessings on Torah:23
+Weekday Shacharit, Blessings on Torah:24
+Weekday Shacharit, Blessings on Torah:25
+Weekday Shacharit, Blessings on Torah:26
+§ תפילת השחר
+Weekday Shacharit, Morning Prayer:1
+Weekday Shacharit, Morning Prayer:2
+Weekday Shacharit, Morning Prayer:3
+Weekday Shacharit, Morning Prayer:4
+Weekday Shacharit, Morning Prayer:5
+Weekday Shacharit, Morning Prayer:6
+Weekday Shacharit, Morning Prayer:7
+Weekday Shacharit, Morning Prayer:8
+Weekday Shacharit, Morning Prayer:9
+Weekday Shacharit, Morning Prayer:10
+Weekday Shacharit, Morning Prayer:11
+Weekday Shacharit, Morning Prayer:12
+Weekday Shacharit, Morning Prayer:13
+Weekday Shacharit, Morning Prayer:14
+§ קרבנות
+Weekday Shacharit, Korbanot:1
+Weekday Shacharit, Korbanot:2
+Weekday Shacharit, Korbanot:3
+Weekday Shacharit, Korbanot:4
+Weekday Shacharit, Korbanot:5
+Weekday Shacharit, Korbanot:6
+Weekday Shacharit, Korbanot:7
+Weekday Shacharit, Korbanot:8
+Weekday Shacharit, Korbanot:9
+Weekday Shacharit, Korbanot:10
+Weekday Shacharit, Korbanot:11
+Weekday Shacharit, Korbanot:12
+Weekday Shacharit, Korbanot:13
+Weekday Shacharit, Korbanot:14
+Weekday Shacharit, Korbanot:15
+Weekday Shacharit, Korbanot:16
+Weekday Shacharit, Korbanot:17
+Weekday Shacharit, Korbanot:18
+Weekday Shacharit, Korbanot:19
+Weekday Shacharit, Korbanot:20
+Weekday Shacharit, Korbanot:21
+Weekday Shacharit, Korbanot:22
+Weekday Shacharit, Korbanot:23
+Weekday Shacharit, Korbanot:24
+Weekday Shacharit, Korbanot:25
+Weekday Shacharit, Korbanot:26
+Weekday Shacharit, Korbanot:27
+Weekday Shacharit, Korbanot:28
+Weekday Shacharit, Korbanot:29
+Weekday Shacharit, Korbanot:30
+Weekday Shacharit, Korbanot:31
+Weekday Shacharit, Korbanot:32
+Weekday Shacharit, Korbanot:33
+Weekday Shacharit, Korbanot:34
+Weekday Shacharit, Korbanot:35
+Weekday Shacharit, Korbanot:36
+Weekday Shacharit, Korbanot:37
+Weekday Shacharit, Korbanot:38
+Weekday Shacharit, Korbanot:39
+Weekday Shacharit, Korbanot:40
+Weekday Shacharit, Korbanot:41
+§ ברייתא דר' ישמעאל
+Weekday Shacharit, B'raita d'Rabi Yishmael:1
+Weekday Shacharit, B'raita d'Rabi Yishmael:2
+Weekday Shacharit, B'raita d'Rabi Yishmael:3
+Weekday Shacharit, B'raita d'Rabi Yishmael:4
+Weekday Shacharit, B'raita d'Rabi Yishmael:5
+Weekday Shacharit, B'raita d'Rabi Yishmael:6
+Weekday Shacharit, B'raita d'Rabi Yishmael:7
+Weekday Shacharit, B'raita d'Rabi Yishmael:8
+Weekday Shacharit, B'raita d'Rabi Yishmael:9
+§ הודו
+Weekday Shacharit, Hodu:2
+Weekday Shacharit, Hodu:3
+Weekday Shacharit, Hodu:4
+Weekday Shacharit, Hodu:5
+Weekday Shacharit, Hodu:6
+Weekday Shacharit, Hodu:8
+Weekday Shacharit, Hodu:9
+Weekday Shacharit, Hodu:10
+Weekday Shacharit, Hodu:11
+Weekday Shacharit, Hodu:13
+Weekday Shacharit, Hodu:15
+Weekday Shacharit, Hodu:17
+Weekday Shacharit, Hodu:19
+Weekday Shacharit, Hodu:21
+Weekday Shacharit, Hodu:23
+Weekday Shacharit, Hodu:25
+Weekday Shacharit, Hodu:27
+Weekday Shacharit, Hodu:29
+Weekday Shacharit, Hodu:31
+Weekday Shacharit, Hodu:33
+Weekday Shacharit, Hodu:34
+Weekday Shacharit, Hodu:35
+Weekday Shacharit, Hodu:36
+Weekday Shacharit, Hodu:38
+Weekday Shacharit, Hodu:39
+§ ישתבח
+Weekday Shacharit, Yishtabach:1
+Weekday Shacharit, Yishtabach:2
+Weekday Shacharit, Yishtabach:3
+Weekday Shacharit, Yishtabach:4
+Weekday Shacharit, Yishtabach:5
+Weekday Shacharit, Yishtabach:6
+Weekday Shacharit, Yishtabach:7
+Weekday Shacharit, Yishtabach:8
+Weekday Shacharit, Yishtabach:9
+§ ק"ש וברכותיה
+Weekday Shacharit, The Shema:1
+Weekday Shacharit, The Shema:2
+Weekday Shacharit, The Shema:3
+Weekday Shacharit, The Shema:4
+Weekday Shacharit, The Shema:5
+Weekday Shacharit, The Shema:6
+Weekday Shacharit, The Shema:7
+Weekday Shacharit, The Shema:8
+Weekday Shacharit, The Shema:9
+Weekday Shacharit, The Shema:10
+Weekday Shacharit, The Shema:11
+Weekday Shacharit, The Shema:12
+Weekday Shacharit, The Shema:13
+Weekday Shacharit, The Shema:14
+Weekday Shacharit, The Shema:15
+Weekday Shacharit, The Shema:16
+Weekday Shacharit, The Shema:17
+Weekday Shacharit, The Shema:18
+Weekday Shacharit, The Shema:19
+Weekday Shacharit, The Shema:20
+Weekday Shacharit, The Shema:21
+Weekday Shacharit, The Shema:22
+Weekday Shacharit, The Shema:23
+Weekday Shacharit, The Shema:24
+Weekday Shacharit, The Shema:25
+Weekday Shacharit, The Shema:26
+Weekday Shacharit, The Shema:27
+Weekday Shacharit, The Shema:28
+Weekday Shacharit, The Shema:29
+Weekday Shacharit, The Shema:30
+Weekday Shacharit, The Shema:31
+Weekday Shacharit, The Shema:32
+Weekday Shacharit, The Shema:33
+Weekday Shacharit, The Shema:34
+Weekday Shacharit, The Shema:35
+Weekday Shacharit, The Shema:36
+Weekday Shacharit, The Shema:37
+Weekday Shacharit, The Shema:38
+Weekday Shacharit, The Shema:39
+§ עמידה
+Weekday Shacharit, Amidah:1
+Weekday Shacharit, Amidah:2
+Weekday Shacharit, Amidah:3
+Weekday Shacharit, Amidah:7
+Weekday Shacharit, Amidah:8
+Weekday Shacharit, Amidah:9
+Weekday Shacharit, Amidah:12
+Weekday Shacharit, Amidah:13
+Weekday Shacharit, Amidah:15
+Weekday Shacharit, Amidah:19
+Weekday Shacharit, Amidah:20
+Weekday Shacharit, Amidah:21
+Weekday Shacharit, Amidah:22
+Weekday Shacharit, Amidah:23
+Weekday Shacharit, Amidah:24
+Weekday Shacharit, Amidah:25
+Weekday Shacharit, Amidah:26
+Weekday Shacharit, Amidah:27
+Weekday Shacharit, Amidah:28
+Weekday Shacharit, Amidah:29
+Weekday Shacharit, Amidah:30
+Weekday Shacharit, Amidah:31
+Weekday Shacharit, Amidah:32
+Weekday Shacharit, Amidah:33
+Weekday Shacharit, Amidah:34
+Weekday Shacharit, Amidah:35
+Weekday Shacharit, Amidah:36
+Weekday Shacharit, Amidah:40
+Weekday Shacharit, Amidah:41
+Weekday Shacharit, Amidah:42
+Weekday Shacharit, Amidah:43
+Weekday Shacharit, Amidah:44
+Weekday Shacharit, Amidah:45
+Weekday Shacharit, Amidah:46
+Weekday Shacharit, Amidah:47
+Weekday Shacharit, Amidah:49
+Weekday Shacharit, Amidah:50
+Weekday Shacharit, Amidah:51
+Weekday Shacharit, Amidah:52
+Weekday Shacharit, Amidah:53
+Weekday Shacharit, Amidah:54
+Weekday Shacharit, Amidah:55
+Weekday Shacharit, Amidah:58
+Weekday Shacharit, Amidah:59
+Weekday Shacharit, Amidah:60
+Weekday Shacharit, Amidah:62
+Weekday Shacharit, Amidah:63
+Weekday Shacharit, Amidah:64
+Weekday Shacharit, Amidah:65
+Weekday Shacharit, Amidah:66
+Weekday Shacharit, Amidah:70
+Weekday Shacharit, Amidah:71
+Weekday Shacharit, Amidah:72
+Weekday Shacharit, Amidah:73
+Weekday Shacharit, Amidah:74
+Weekday Shacharit, Amidah:75
+Weekday Shacharit, Amidah:76
+Weekday Shacharit, Amidah:77
+Weekday Shacharit, Amidah:78
+Weekday Shacharit, Amidah:79
+Weekday Shacharit, Amidah:80
+Weekday Shacharit, Amidah:81
+Weekday Shacharit, Amidah:82
+Weekday Shacharit, Amidah:83
+Weekday Shacharit, Amidah:91
+Weekday Shacharit, Amidah:92
+Weekday Shacharit, Amidah:93
+Weekday Shacharit, Amidah:94
+Weekday Shacharit, Amidah:95
+Weekday Shacharit, Amidah:96
+Weekday Shacharit, Amidah:97
+Weekday Shacharit, Amidah:98
+Weekday Shacharit, Amidah:101
+Weekday Shacharit, Amidah:102
+Weekday Shacharit, Amidah:103
+Weekday Shacharit, Amidah:107
+Weekday Shacharit, Amidah:116
+Weekday Shacharit, Amidah:117
+Weekday Shacharit, Amidah:121
+Weekday Shacharit, Amidah:122
+Weekday Shacharit, Amidah:123
+Weekday Shacharit, Amidah:124
+Weekday Shacharit, Amidah:125
+§ לשני וחמישי
+Weekday Shacharit, For Monday & Thursday:26
+Weekday Shacharit, For Monday & Thursday:27
+Weekday Shacharit, For Monday & Thursday:28
+Weekday Shacharit, For Monday & Thursday:29
+Weekday Shacharit, For Monday & Thursday:30
+Weekday Shacharit, For Monday & Thursday:31
+§ קריאת התורה
+Weekday Shacharit, Torah Reading:3
+Weekday Shacharit, Torah Reading:4
+Weekday Shacharit, Torah Reading:5
+Weekday Shacharit, Torah Reading:6
+Weekday Shacharit, Torah Reading:7
+Weekday Shacharit, Torah Reading:8
+Weekday Shacharit, Torah Reading:9
+Weekday Shacharit, Torah Reading:10
+Weekday Shacharit, Torah Reading:11
+Weekday Shacharit, Torah Reading:12
+Weekday Shacharit, Torah Reading:13
+Weekday Shacharit, Torah Reading:14
+Weekday Shacharit, Torah Reading:15
+Weekday Shacharit, Torah Reading:16
+Weekday Shacharit, Torah Reading:17
+Weekday Shacharit, Torah Reading:18
+Weekday Shacharit, Torah Reading:19
+Weekday Shacharit, Torah Reading:20
+Weekday Shacharit, Torah Reading:21
+Weekday Shacharit, Torah Reading:22
+Weekday Shacharit, Torah Reading:23
+Weekday Shacharit, Torah Reading:24
+Weekday Shacharit, Torah Reading:25
+Weekday Shacharit, Torah Reading:26
+Weekday Shacharit, Torah Reading:27
+Weekday Shacharit, Torah Reading:28
+Weekday Shacharit, Torah Reading:29
+Weekday Shacharit, Torah Reading:30
+Weekday Shacharit, Torah Reading:31
+Weekday Shacharit, Torah Reading:32
+Weekday Shacharit, Torah Reading:33
+Weekday Shacharit, Torah Reading:34
+§ הכנסת ספר תורה
+Weekday Shacharit, Ashrei:24
+Weekday Shacharit, Ashrei:25
+Weekday Shacharit, Ashrei:26
+Weekday Shacharit, Ashrei:27
+Weekday Shacharit, Ashrei:28
+Weekday Shacharit, Ashrei:29
+Weekday Shacharit, Ashrei:30
+§ אשרי
+Weekday Shacharit, Ashrei:1
+Weekday Shacharit, Ashrei:6
+Weekday Shacharit, Ashrei:7
+Weekday Shacharit, Ashrei:8
+Weekday Shacharit, Ashrei:9
+Weekday Shacharit, Ashrei:10
+Weekday Shacharit, Ashrei:11
+Weekday Shacharit, Ashrei:12
+Weekday Shacharit, Ashrei:13
+Weekday Shacharit, Ashrei:14
+Weekday Shacharit, Ashrei:15
+Weekday Shacharit, Ashrei:16
+Weekday Shacharit, Ashrei:17
+Weekday Shacharit, Ashrei:18
+Weekday Shacharit, Ashrei:19
+Weekday Shacharit, Ashrei:20
+Weekday Shacharit, Ashrei:21
+Weekday Shacharit, Ashrei:22
+Weekday Shacharit, Ashrei:23
+§ בית יעקב
+Weekday Shacharit, Beit Yaakov:1
+Weekday Shacharit, Beit Yaakov:2
+Weekday Shacharit, Beit Yaakov:3
+Weekday Shacharit, Beit Yaakov:4
+§ שיר של יום
+Weekday Shacharit, Song of the Day:10
+Weekday Shacharit, Song of the Day:11
+Weekday Shacharit, Song of the Day:12
+Weekday Shacharit, Song of the Day:13
+Weekday Shacharit, Song of the Day:25
+§ קוה
+Weekday Shacharit, Kaveh:1
+Weekday Shacharit, Kaveh:2
+Weekday Shacharit, Kaveh:3
+Weekday Shacharit, Kaveh:4
+Weekday Shacharit, Kaveh:5
+Weekday Shacharit, Kaveh:6
+Weekday Shacharit, Kaveh:7
+Weekday Shacharit, Kaveh:8
+Weekday Shacharit, Kaveh:9
+Weekday Shacharit, Kaveh:10
+Weekday Shacharit, Kaveh:11
+Weekday Shacharit, Kaveh:12
+Weekday Shacharit, Kaveh:13
+Weekday Shacharit, Kaveh:14
+Weekday Shacharit, Kaveh:15
+Weekday Shacharit, Kaveh:16
+Weekday Shacharit, Kaveh:17
+Weekday Shacharit, Kaveh:18
+§ עלינו
+Weekday Shacharit, Aleinu:1
+Weekday Shacharit, Aleinu:2
+Weekday Shacharit, Aleinu:3
+Weekday Shacharit, Aleinu:4
+Weekday Shacharit, Aleinu:5
+Weekday Shacharit, Aleinu:6
+Weekday Shacharit, Aleinu:7
+Weekday Shacharit, Aleinu:8
+Weekday Shacharit, Aleinu:9

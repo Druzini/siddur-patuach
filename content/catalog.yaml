@@ -1,0 +1,140 @@
+# One entry per prayer id in prayers.yaml, in the order the app lists them within a group.
+# group: daily | blessings | more_blessings | special. choices: [{fact, label}] (each fact must be in facts.json).
+
+shacharit:
+  title: "שחרית"
+  group: daily
+mincha:
+  title: "מנחה"
+  group: daily
+maariv:
+  title: "ערבית"
+  group: daily
+asher_yatzar:
+  title: "אשר יצר"
+  group: daily
+kriat_shema_al_hamita:
+  title: "קריאת שמע שעל המיטה"
+  group: daily
+tikkun_chatzot:
+  title: "תיקון חצות (נוסח עדות המזרח)"
+  group: daily
+birkat_hamazon:
+  title: "ברכת המזון"
+  group: blessings
+  choices:
+    - {fact: zimun, label: "זימון (שלושה)"}
+    - {fact: zimun_asara, label: "זימון בעשרה"}
+    - {fact: shabbat, label: "שבת (סעודה שנמשכה)"}
+    - {fact: sheva_brachot, label: "שבע ברכות"}
+    - {fact: brit_milah, label: "ברית מילה"}
+    - {fact: forgot_insertion, label: "שכחתי רצה / יעלה ויבא"}
+    - {fact: meal_started_by_day, label: "הסעודה התחילה ביום"}
+meein_shalosh:
+  title: "ברכה אחרונה מעין שלוש"
+  group: blessings
+  choices:
+    - {fact: food_mezonot, label: "מזונות"}
+    - {fact: food_wine, label: "יין"}
+    - {fact: food_fruit, label: "פירות משבעת המינים"}
+    - {fact: fruit_of_israel, label: "פירות ארץ ישראל"}
+    - {fact: meal_started_by_day, label: "הסעודה התחילה ביום"}
+hafrashat_challah:
+  title: "סדר הפרשת חלה"
+  group: blessings
+terumot_maasrot:
+  title: "סדר הפרשת תרומות ומעשרות"
+  group: blessings
+tefilat_haderech:
+  title: "תפלת הדרך"
+  group: blessings
+brit_milah:
+  title: "סדר ברית מילה"
+  group: blessings
+sheva_brachot:
+  title: "סדר שבע ברכות"
+  group: blessings
+mealtime:
+  title: "סדר סעודה וברכותיה"
+  group: more_blessings
+blessing_on_foods:
+  title: "ברכות הנהנין"
+  group: more_blessings
+haetz:
+  title: "בורא פרי העץ"
+  group: more_blessings
+haadamah:
+  title: "בורא פרי האדמה"
+  group: more_blessings
+shehakol:
+  title: "ברכת שהכל"
+  group: more_blessings
+borei_nefashot:
+  title: "בורא נפשות"
+  group: more_blessings
+shehecheyanu:
+  title: "ברכת שהחיינו"
+  group: more_blessings
+fragrant_spices:
+  title: "ריח בשמים"
+  group: more_blessings
+fragrant_herbs:
+  title: "ריח טוב שבעשבים"
+  group: more_blessings
+fragrant_shrubs:
+  title: "ריח טוב שבעצים"
+  group: more_blessings
+fragrant_fruit:
+  title: "ריח טוב שבפירות"
+  group: more_blessings
+fragrant_oils:
+  title: "שמן אפרסמון"
+  group: more_blessings
+lightning_thunder:
+  title: "ברכת ברקים ורעמים"
+  group: more_blessings
+rainbow:
+  title: "ברכת הקשת"
+  group: more_blessings
+ocean:
+  title: "הים הגדול"
+  group: more_blessings
+praise_blessings:
+  title: "ברכות שונות"
+  group: more_blessings
+tevilat_kelim:
+  title: "ברכת טבילת כלים"
+  group: more_blessings
+mezuzah:
+  title: "ברכת המזוזה"
+  group: more_blessings
+tefilat_haderech_avir:
+  title: "תפילת הדרך לטסים באוירון"
+  group: more_blessings
+pidyon_haben:
+  title: "סדר פדיון הבן"
+  group: more_blessings
+erusin_nisuin:
+  title: "סדר ברכות אירוסין ונשואין"
+  group: more_blessings
+chanukah_lighting:
+  title: "סדר הדלקת נרות חנוכה"
+  group: special
+sefirat_haomer:
+  title: "ספירת העומר"
+  group: special
+kiddush_levana:
+  title: "קידוש לבנה"
+  group: special
+birkat_hailanot:
+  title: "ברכת האילנות"
+  group: special
+havdala:
+  title: "סדר הבדלה"
+  group: special
+shir_hashirim:
+  title: "שיר השירים"
+  group: special
+selichot:
+  title: "סליחות"
+  group: special

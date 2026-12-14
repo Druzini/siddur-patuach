@@ -1,0 +1,17 @@
+{
+  "tachanunEndOfTishrei": false,
+  "tachanunWeekAfterShavuos": false,
+  "tachanun13SivanOutOfIsrael": false,
+  "tachanunPesachSheni": false,
+  "tachanun15IyarOutOfIsrael": false,
+  "tachanunMinchaErevLagBaomer": false,
+  "tachanunShivasYemeiHamiluim": false,
+  "tachanunWeekOfHod": true,
+  "tachanunWeekOfPurim": true,
+  "tachanunFridays": true,
+  "tachanunSundays": true,
+  "tachanunMinchaAllYear": true,
+  "hallelOnNationalHolidays": false,
+  "kiddushLevanaFromDays": 7,
+  "kiddushLevanaUntil": "FIFTEEN_DAYS"
+}
